@@ -1,0 +1,17 @@
+# Changes here will be overwritten by Copier
+_commit: 5.0.0a4
+_src_path: https://github.com/DiamondLightSource/python-copier-template.git
+author_email: bar@observatorysciences.co.uk
+author_name: Bryn Roberts
+description: A simple softioc to test the use of the python copier template
+distribution_name: copier-test
+docker: true
+docker_debug: false
+docs_type: README
+git_platform: github.com
+github_org: 8ryn
+package_name: copier_test
+pypi: false
+repo_name: copier-test
+strict_typing: true
+type_checker: pyright
